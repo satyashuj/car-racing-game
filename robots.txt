@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://satyashuj.github.io/car-racing-game/sitemap.xml
